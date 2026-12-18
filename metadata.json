@@ -1,0 +1,6 @@
+{
+  "name": "Goal Investor",
+  "description": "A simple, student-friendly SIP goal calculator and investing guide for first-time investors in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
